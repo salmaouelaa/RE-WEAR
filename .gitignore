@@ -1,0 +1,7 @@
+# prevents your api keys from accidently going public on github 
+
+.env
+.vscode/
+__pycache__/
+*.pyc
+search_logs.jsonl

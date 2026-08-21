@@ -1,0 +1,16 @@
+streamlit
+# Builds the web dashboard
+google-genai
+# Connects Python to the Gemini API
+python-dotenv
+# Loads your GEMINI_API_KEY from .env
+pandas
+# Handles the detected wardrobe data
+plotly
+# Creates dashboard charts
+Pillow
+# Handles uploaded images
+
+
+# in this file we put the names of all libs and python packages needed for this project
+# to run : pip install -r requirements.txt
